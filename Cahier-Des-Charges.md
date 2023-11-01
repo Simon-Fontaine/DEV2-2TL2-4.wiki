@@ -21,7 +21,9 @@ colonie de fourmis pour enrichir ses recherches.
 
 #### 2.2 Prestataires
 
-- À définir
+- BONGARTZ Maxime
+- FONTAINE Simon
+- LADRIÈRE Guillaume
 
 ### 3. Objectif/justification du projet
 
