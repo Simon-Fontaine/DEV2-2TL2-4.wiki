@@ -1,5 +1,3 @@
-## MVP (Minimum Viable Product)
-
 Le MVP permettra de simuler la vie d'une colonie de fourmis avec les fonctionnalités de base suivantes :
 
 - **Reine et Reproduction**: Une reine capable de pondre des larves périodiquement, avec un cycle de vie défini pour chaque larve jusqu'à devenir une fourmi adulte.
