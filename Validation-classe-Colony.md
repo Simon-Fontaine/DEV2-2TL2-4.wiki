@@ -1,4 +1,4 @@
-[ici](https://github.com/Simon-Fontaine/2TL2-4/blob/dev/src/tests/test_colony.py) Classe Colony<br>
-[ici](https://github.com/Simon-Fontaine/2TL2-4/blob/dev/src/tests/test_colony.xlsx) Tableau tests<br>
-[ici](https://github.com/Simon-Fontaine/2TL2-4/blob/dev/src/tests/test_colony.py) Classe test<br>
+[Classe Colony](https://github.com/Simon-Fontaine/2TL2-4/blob/dev/src/tests/test_colony.py) <br>
+[Tableau test unitaires](https://github.com/Simon-Fontaine/2TL2-4/blob/dev/src/tests/test_colony.xlsx) <br>
+[Classe test unitaires](https://github.com/Simon-Fontaine/2TL2-4/blob/dev/src/tests/test_colony.py) <br>
 
