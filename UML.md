@@ -5,7 +5,7 @@ Ce schéma UML décrit les différentes **classes** faisant partie de ce projet 
 
 1. **Colonie**  
    - Il s’agit de la **classe principale**.  
-   - Elle **possède** ou **contient** toutes les autres classes (Nourriture, Fourmi, Oeuf et Reine).  
+   - Elle **possède** toutes les autres classes (Nourriture, Fourmi, Oeuf et Reine).  
    - Elle gère également la logique globale du projet (mise à jour, pondre œufs, etc.).
 
 2. **Nourriture**  
